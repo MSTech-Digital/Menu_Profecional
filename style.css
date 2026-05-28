@@ -1,0 +1,205 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins', sans-serif;
+}
+
+body{
+  background:#111;
+  color:white;
+}
+
+/* HERO */
+
+.hero{
+  position:relative;
+  height:100vh;
+
+  background:url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1470&auto=format&fit=crop');
+
+  background-size:cover;
+  background-position:center;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  text-align:center;
+  padding:20px;
+}
+
+.overlay{
+  position:absolute;
+  width:100%;
+  height:100%;
+  background:rgba(0,0,0,.65);
+}
+
+.hero-content{
+  position:relative;
+  z-index:2;
+}
+
+.hero-content h1{
+  font-size:65px;
+  margin-bottom:15px;
+}
+
+.hero-content p{
+  font-size:22px;
+  color:#ddd;
+  margin-bottom:30px;
+}
+
+.btn{
+  display:inline-block;
+  padding:15px 40px;
+  background:#d4a762;
+  color:white;
+  text-decoration:none;
+  border-radius:50px;
+  font-weight:600;
+  transition:.3s;
+}
+
+.btn:hover{
+  background:#bf934f;
+  transform:scale(1.05);
+}
+
+/* CATEGORIAS */
+
+.categorias{
+  background:white;
+  padding:20px;
+
+  display:flex;
+  gap:15px;
+
+  overflow-x:auto;
+}
+
+.categorias button{
+  border:none;
+  padding:14px 24px;
+  border-radius:30px;
+  background:#ececec;
+  cursor:pointer;
+  font-size:15px;
+  transition:.3s;
+}
+
+.categorias button:hover,
+.categorias .active{
+  background:#d4a762;
+  color:white;
+}
+
+/* MENU */
+
+.menu{
+  max-width:1300px;
+  margin:auto;
+  padding:70px 20px;
+}
+
+.titulo{
+  text-align:center;
+  margin-bottom:50px;
+}
+
+.titulo h2{
+  font-size:45px;
+  color:#d4a762;
+  margin-bottom:10px;
+}
+
+.titulo p{
+  color:#aaa;
+}
+
+.grid{
+  display:grid;
+
+  grid-template-columns:
+  repeat(auto-fit,minmax(300px,1fr));
+
+  gap:30px;
+}
+
+.card{
+  background:#1d1d1d;
+  border-radius:25px;
+  overflow:hidden;
+  transition:.4s;
+}
+
+.card:hover{
+  transform:translateY(-10px);
+}
+
+.card img{
+  width:100%;
+  height:240px;
+  object-fit:cover;
+}
+
+.card-content{
+  padding:25px;
+}
+
+.card-content h3{
+  margin-bottom:12px;
+  font-size:24px;
+}
+
+.card-content p{
+  color:#bdbdbd;
+  margin-bottom:20px;
+  line-height:1.6;
+}
+
+.precio{
+  color:#d4a762;
+  font-size:24px;
+  font-weight:700;
+}
+
+/* WHATSAPP */
+
+.whatsapp{
+  position:fixed;
+  bottom:20px;
+  right:20px;
+
+  background:#25D366;
+  color:white;
+
+  padding:16px 24px;
+
+  border-radius:50px;
+
+  text-decoration:none;
+  font-weight:600;
+
+  box-shadow:0 5px 20px rgba(0,0,0,.3);
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+  .hero-content h1{
+    font-size:42px;
+  }
+
+  .hero-content p{
+    font-size:17px;
+  }
+
+  .titulo h2{
+    font-size:34px;
+  }
+
+}
